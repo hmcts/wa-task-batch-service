@@ -103,6 +103,8 @@
     "@opentelemetry/instrumentation-mysql": "0.71.0",
     "@opentelemetry/instrumentation-pg": "0.78.0",
     "test-exclude": "7.0.2",
-    "@opentelemetry/instrumentation-http": "0.301.2"
+    "@opentelemetry/instrumentation-http": "0.301.2",
+    "cross-spawn": "7.1.1",
+    "tar": "7.5.24"
   }
 }
