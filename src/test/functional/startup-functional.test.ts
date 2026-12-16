@@ -50,5 +50,5 @@ test('should verify server starts, gets S2S token, and calls task monitor', asyn
   expect(output).toContain('Application started');
   expect(output).toContain('Received S2S token');
   expect(output).toContain('Status: 200');
-  expect(output).toContain('Response: {"job_details":{"name":"INITIATION"}}');
+  expect(output).toContain('Response: {"job_details":{"name":"TASK_TERMINATION_FAILURES"}}');
 }, 60000);
