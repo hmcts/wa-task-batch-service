@@ -5762,14 +5762,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.6":
-  version: 7.1.2
-  resolution: "cross-spawn@npm:7.1.2"
+"cross-spawn@npm:7.1.1":
+  version: 7.1.1
+  resolution: "cross-spawn@npm:7.1.1"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
+  checksum: 10c0/00f2f11c442b7e921e84f1a0948c93fd5fab5d6d4578bf380fa42241c7e9d4fd4ed94596ef2e4dd9175478acff6ea3d5a2689d2a1ce763637b931952da934ad7
   languageName: node
   linkType: hard
 
@@ -6468,7 +6468,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"follow-redirects@npm:^1.16.2":
+"follow-redirects@npm:1.16.3":
   version: 1.16.3
   resolution: "follow-redirects@npm:1.16.3"
   peerDependenciesMeta:
@@ -9133,15 +9133,6 @@ __metadata:
   bin:
     schema-utils: bin/schema-utils.js
   checksum: 10c0/fc8b01eef99310cb51efdc7af01d3c00a663f3f1a8f5971165a108ff27a7d1e2eb9300e947456de60bfcd5384a0892ce14054ab64b692fc9c1f60aef97c30d56
-  languageName: node
-  linkType: hard
-
-"semver@npm:6.3.2":
-  version: 6.3.2
-  resolution: "semver@npm:6.3.2"
-  bin:
-    semver: bin/semver.js
-  checksum: 10c0/210073b9a7ca6e854ae003d2a735937ac9bce09b34975f28e1dd4c9fce41c1ebfa11aa2babf25ed72c1c79037db39ef7cfba441d05888d558745f47becc14c8f
   languageName: node
   linkType: hard
 
