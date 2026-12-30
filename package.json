@@ -99,7 +99,7 @@
     "@azure/msal-node": "7.2.4",
     "follow-redirects": "1.16.3",
     "glob": "14.0.6",
-    "minimatch": "11.0.10",
+    "minimatch": "11.0.25",
     "@opentelemetry/instrumentation-mysql": "0.71.0",
     "@opentelemetry/instrumentation-pg": "0.78.0",
     "test-exclude": "7.0.2",
